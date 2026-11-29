@@ -1,0 +1,13 @@
+## Interface: 110207, 120000, 120001, 120100, 120105
+## X-Interface: 110207, 120000, 120001, 120100, 120105
+## Title: SpeakStone Narration - Chatter Part 3
+## Notes: NPC gossip, and item/book/tome text, for SpeakStone Narration. Not tied to one expansion -- install alongside any expansion pack. Requires SpeakStone_Main.
+## Author: Nerf, SpeakStone@beanw.co.uk
+## Version: 6.1.5
+
+## RequiredDeps: SpeakStone_Main
+
+SoundLengths.lua
+SentenceTimings.lua
+ClipChunks.lua
+Register.lua
